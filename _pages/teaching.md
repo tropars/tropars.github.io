@@ -29,6 +29,10 @@ Please find bellow some of the material I use during my lectures and labs.
 <!-- - [Distributed Systems for Data Processing](#distributed-systems-for-data-processing) -->
 
 
+### Séminaires "Enseigner le Cloud"
+
+- [Blog des séminaires "Enseigner le Cloud" organisés par le projet LaTêteDansLesNuages](https://im2ag-ltdln-blog.univ-grenoble-alpes.fr/)
+
 ### Tutorials about the use of public Cloud platforms
 
 - [Tutorials on Google Cloud](https://roparst.gricad-pages.univ-grenoble-alpes.fr/cloud-tutorials/)
